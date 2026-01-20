@@ -2,6 +2,12 @@
 
 Fine-tuned FunctionGemma 270M model for Python function calling tasks. This repository contains the complete pipeline for training, evaluating, and deploying a specialized function-calling model.
 
+### Architecture Comparison
+
+![Routing Architecture](routing.png)
+
+The diagram above illustrates the difference between traditional LLM-based tool routing and FunctionGemma's direct approach. Traditional methods require cloud-based LLM calls for each routing decision, while FunctionGemma provides deterministic, local function calling.
+
 ## 🎯 Overview
 
 This project fine-tunes [FunctionGemma 270M](https://huggingface.co/google/functiongemma-270m-it) to translate natural language queries into structured Python function calls. The model achieves **100% accuracy** on test data, improving from 81.0% baseline (+19.0% improvement).
@@ -234,12 +240,6 @@ The fine-tuned model achieves:
 - ✅ Correct function selection for all test cases
 - ✅ Correct argument extraction for all test cases
 - ✅ **+19.0% improvement** over baseline
-
-### Architecture Comparison
-
-![Routing Architecture](routing.png)
-
-The diagram above illustrates the difference between traditional LLM-based tool routing and FunctionGemma's direct approach. Traditional methods require cloud-based LLM calls for each routing decision, while FunctionGemma provides deterministic, local function calling.
 
 ### Example Outputs
 
