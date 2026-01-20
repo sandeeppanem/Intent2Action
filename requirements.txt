@@ -1,0 +1,24 @@
+# Core ML Libraries
+torch>=2.0.0
+transformers>=4.40.0
+accelerate>=0.25.0
+peft>=0.8.0
+
+# Hugging Face Hub for model access
+huggingface_hub>=0.20.0
+
+# Data handling (optional, but useful)
+datasets>=2.16.0
+
+# Tokenizer dependencies
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Optional: For training/evaluation (if needed)
+# trl>=0.7.0
+# evaluate>=0.4.0
+# tensorboard>=2.15.0
+
+# Utilities
+numpy>=1.24.0
+

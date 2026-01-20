@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Model files
+model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Data files (keep structure, ignore large files)
+*.zip
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+runs/
+logs/
+
+# Temporary files
+*.tmp
+temp_*
+README_dataset.md
+
+# Sensitive files
+.env
+.env.local
+*.key
+*.pem
+secrets.json
+credentials.json
+

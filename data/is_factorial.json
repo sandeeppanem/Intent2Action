@@ -1,0 +1,51 @@
+[
+  { "content": "Find the factorial of 6.", "arguments": { "n": 6 } },
+  { "content": "Compute 8 factorial.", "arguments": { "n": 8 } },
+  { "content": "What is the factorial of 10?", "arguments": { "n": 10 } },
+  { "content": "Calculate the factorial value for 5.", "arguments": { "n": 5 } },
+
+  { "content": "Find the product of all positive integers from 1 to 7.", "arguments": { "n": 7 } },
+  { "content": "Multiply all whole numbers from 1 up to 9.", "arguments": { "n": 9 } },
+  { "content": "What do you get when you multiply numbers from 1 through 4?", "arguments": { "n": 4 } },
+  { "content": "Compute the result of multiplying integers 1 to 11.", "arguments": { "n": 11 } },
+
+  { "content": "Evaluate 12!.", "arguments": { "n": 12 } },
+  { "content": "What is the value of 3! ?", "arguments": { "n": 3 } },
+  { "content": "Calculate n! for n = 15.", "arguments": { "n": 15 } },
+  { "content": "Find the value of 18!.", "arguments": { "n": 18 } },
+
+  { "content": "Find how many ways 6 distinct items can be arranged.", "arguments": { "n": 6 } },
+  { "content": "Compute the total permutations possible for 5 unique elements.", "arguments": { "n": 5 } },
+  { "content": "How many possible orderings exist for 7 different objects?", "arguments": { "n": 7 } },
+  { "content": "Calculate the number of permutations of 8 items.", "arguments": { "n": 8 } },
+
+  { "content": "Determine the factorial of 0.", "arguments": { "n": 0 } },
+  { "content": "What is 1 factorial?", "arguments": { "n": 1 } },
+  { "content": "Compute the factorial for 14.", "arguments": { "n": 14 } },
+  { "content": "Find the factorial value of 16.", "arguments": { "n": 16 } },
+
+  { "content": "Find the product of the first 13 natural numbers.", "arguments": { "n": 13 } },
+  { "content": "Multiply all numbers starting from 1 up to 17.", "arguments": { "n": 17 } },
+  { "content": "What is the product of integers from 1 to 19?", "arguments": { "n": 19 } },
+  { "content": "Calculate the product of numbers from 1 through 20.", "arguments": { "n": 20 } },
+
+  { "content": "Evaluate factorial for n = 21.", "arguments": { "n": 21 } },
+  { "content": "Compute 22!.", "arguments": { "n": 22 } },
+  { "content": "Find the factorial of 24.", "arguments": { "n": 24 } },
+  { "content": "What is the factorial value of 25?", "arguments": { "n": 25 } },
+
+  { "content": "Find the number of ways to arrange 9 distinct objects.", "arguments": { "n": 9 } },
+  { "content": "How many unique permutations are possible for 10 items?", "arguments": { "n": 10 } },
+  { "content": "Calculate arrangements count for 11 unique elements.", "arguments": { "n": 11 } },
+  { "content": "Determine the total orderings of 12 distinct items.", "arguments": { "n": 12 } },
+
+  { "content": "Compute the factorial result for 30.", "arguments": { "n": 30 } },
+  { "content": "What is the value of 27! ?", "arguments": { "n": 27 } },
+  { "content": "Find the product of all integers from 1 to 28.", "arguments": { "n": 28 } },
+  { "content": "Multiply every natural number from 1 up to 29.", "arguments": { "n": 29 } },
+
+  { "content": "Compute the factorial of 32.", "arguments": { "n": 32 } },
+  { "content": "Find the product of all numbers from 1 to 35.", "arguments": { "n": 35 } },
+  { "content": "Determine how many ways 15 distinct items can be arranged.", "arguments": { "n": 15 } },
+  { "content": "Calculate 20! for n = 20.", "arguments": { "n": 20 } }
+]
