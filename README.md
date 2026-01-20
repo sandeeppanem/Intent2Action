@@ -243,11 +243,11 @@ The fine-tuned model achieves:
 
 ### Example Outputs
 
-**Input**: "What is the GCD of 48 and 18?"
-**Output**: `{"name": "gcd", "arguments": {"a": 48, "b": 18}}`
+**Input**: "What is the greatest divisor shared by 35 and 49?"
+**Output**: `{"name": "gcd", "arguments": {"a": 35, "b": 49}}`
 
-**Input**: "Find the 10th Fibonacci number"
-**Output**: `{"name": "fibonacci", "arguments": {"n": 10}}`
+**Input**: "Calculate 20! for n = 20."
+**Output**: `{"name": "is_factorial", "arguments": {"n": 20}}`
 
 ## 🔗 Links
 
@@ -262,7 +262,7 @@ The fine-tuned model achieves:
 ### Papers
 
 - Gemma: Open Models Based on Gemini Research and Technology. Google DeepMind, 2024.
-- FunctionGemma: Specialized Function Calling Models. Google, 2024.
+- FunctionGemma: Specialized Function Calling Models. Google, 2025.
 
 ### Documentation
 
